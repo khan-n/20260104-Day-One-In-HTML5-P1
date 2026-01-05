@@ -1,14 +1,13 @@
+/* **NAV Style Start** */
 nav li{
     display: inline;
     list-style: none;
     margin-right: 50px;
-    
 }
 
 nav li a{
     text-decoration: none;
     color: black;
-
 }
 
 nav li:hover{
@@ -18,11 +17,46 @@ nav li:hover{
 nav ul{
     display: flex;
     justify-content: flex-end;
-}
+}   /* ===NAV Style End=== */
 
+
+/* **Footer Style Start** */
 #footertxt{
     text-align: center;
     padding: 20px;
     background-color: #f1f1f1;
     margin-top: 20px;
-}   
+}   /* ===Footer Style End=== */
+
+/* **Table Style Start** */
+
+table {
+    border-collapse: collapse;
+    width: 100%;
+}
+
+th, td {
+     border: 1px solid black;
+     padding: 8px;
+     text-align: center;
+}   /* ===Table Style End=== */
+
+
+/* Form Style Start */
+form {
+    max-width: 600px;
+    margin: 0 auto;
+    padding: 20px;
+    border: 1px solid #ccc;
+    border-radius: 5px;
+    background-color: #f9f9f9;
+    display: auto;
+}
+#formtitle{
+    text-align: center;
+    margin-bottom: 20px;
+}
+#formt1{
+    text-align: center;
+    margin-bottom: 5px;
+}   /* ===Form Style End=== */

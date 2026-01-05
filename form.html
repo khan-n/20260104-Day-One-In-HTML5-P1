@@ -1,0 +1,149 @@
+<!DOCTYPE html>
+<html lang="en">
+    <head>
+        <meta charset="UTF-8">
+        <meta name="viewport" content="width=device-width, initial-scale=1.0">
+        <title>All about FORMS!</title>
+        <link rel="stylesheet" href="audio-video-structure-css/av-structure.css">
+    </head>
+
+
+
+    <body>
+        <header>
+        <nav class="nav-links">
+            <ul>
+                <li><a href="Home.html">Home</a></li>
+                <li><a href="AboutUs.html">About Us</a></li>
+                <li><a href="instructions.html">Instructions</a></li>
+                <li><a href="audio-video.html">Audio & Video</a></li>
+                <li><a href="flex.html">Flex</a></li>
+                <li><a href="form.html">Form</a></li>
+                <li><a href="table.html">Table</a></li>
+                
+            </ul>
+
+            <!-- Notice that the links are relative paths to other HTML files in the same directory and the nav tag has been given a class: class="nav-links" -->
+        </nav>
+        </header>
+
+        <h1 id="formtitle">KN AutoMods</h1>
+
+        <header>
+            <h2 id="formt1">Client Details</h2>
+            <form action="/submit-form" method="post">
+                <label for="name">Name:</label>
+                <input type="text" id="name" name="name" required><br><br>
+
+                <label for="email">Email:</label>
+                <input type="email" id="email" name="email" required><br><br>
+
+                <input type="radio" id="first-visit" name="visit-frequency" value="first-visit">
+                <label for="first-visit"> First Visit</label><br>
+
+                <input type="radio" id="returning-visit" name="visit-frequency" value="returning-visit">
+                <label for="returning-visit"> Returning Visit</label><br><br>
+
+                <fieldset>
+                    <legend>Visit Type</legend>
+                    <input type="radio" id="scheduled-appointment" name="visit-frequency" value="scheduled-appointment">
+                    <label for="scheduled-appointment"> Scheduled Appointment</label><br>
+                    <input type="radio" id="walk-in-visit" name="visit-frequency" value="walk-in-visit">
+                    <label for="walk-in-visit"> Walk-in Visit</label><br>
+                </fieldset><br>
+
+                <fieldset>
+                    <legend>Car Details</legend>
+
+                    <label for="car-brand">Car Brand:</label>
+                    <select id="car-brand" name="car-brand">
+                        <option value="toyota">Toyota</option>
+                        <option value="nissan">Nissan</option>
+                        <option value="honda">Honda</option>
+                        <option value="ford">Ford</option>
+                    </select><br><br>
+
+                    <label for="model-year" >Model Year:</label>
+                        <select id="model-year" name="model-year">
+                            <option value="1990">1990</option>
+                            <option value="1991">1991</option>
+                            <option value="1992">1992</option>
+                            <option value="1993">1993</option>
+                            <option value="1994">1994</option>
+                            <option value="1995">1995</option>
+                            <option value="1996">1996</option>
+                            <option value="1997">1997</option>
+                            <option value="1998">1998</option>
+                            <option value="1999">1999</option>
+                            <option value="2000">2000</option>
+                            <option value="2001">2001</option>
+                            <option value="2002">2002</option>
+                            <option value="2003">2003</option>
+                            <option value="2004">2004</option>
+                            <option value="2005">2005</option>
+                            <option value="2006">2006</option>
+                            <option value="2007">2007</option>
+                            <option value="2008">2008</option>
+                            <option value="2009">2009</option>
+                            <option value="2010">2010</option>
+                            <option value="2011">2011</option>
+                            <option value="2012">2012</option>
+                            <option value="2013">2013</option>
+                            <option value="2014">2014</option>
+                            <option value="2015">2015</option>
+                            <option value="2016">2016</option>
+                            <option value="2017">2017</option>
+                            <option value="2018">2018</option>
+                            <option value="2019">2019</option>
+                            <option value="2020">2020</option>
+                            <option value="2021">2021</option>
+                            <option value="2022">2022</option>
+                            <option value="2023">2023</option>
+                            <option value="2024">2024</option>
+                            <option value="2025">2025</option>
+                            <option value="2026">2026</option>
+                        </select><br><br>
+
+                    <label for="age">Age:</label>
+                    <input type="number" id="age" name="age" min="1" max="120"><br><br>
+                </fieldset><br>
+
+                <fieldset>
+                    <legend>Service Options</legend>
+                    
+                    <input type="checkbox" id="oil-change" name="service-list" value="oil-change">
+                    <label for="oil-change"> Oil Change</label><br>
+                    <input type="checkbox" id="tire-rotation" name="service-list" value="tire-rotation">
+                    <label for="tire-rotation"> Tire Rotation</label><br>
+                    <input type="checkbox" id="brake-inspection" name="service-list" value="brake-inspection">
+                    <label for="brake-inspection"> Brake Inspection</label><br>
+                    <input type="checkbox" id="full-service" name="service-list" value="full-service">
+                    <label for="full-service"> Full Service</label><br>
+                    <input type="checkbox" id="engine-diagnosis" name="service-list" value="engine-diagnosis">
+                    <label for="engine-diagnosis"> Engine Diagnosis</label><br>
+                    <input type="checkbox" id="car-wash" name="service-list" value="car-wash">
+                    <label for="car-wash"> Car Wash</label><br>
+
+                </fieldset><br>
+                
+                <fieldset>
+                    <legend>Additional Notes</legend>
+                    
+                    <textarea id="additional-notes" name="additional-notes" rows="4" cols="75"></textarea><br>
+                </fieldset><br>
+
+                <input type="submit" value="Submit">
+                <showcase-button></showcase-button>
+
+                <button type="reset">Reset</button>
+                
+
+            </form>
+        </header>
+
+        <footer>
+            <p id="footertxt">© 2026 Khan Nuruzzaman. All rights reserved.</p>
+        </footer>
+        
+    </body>
+</html>

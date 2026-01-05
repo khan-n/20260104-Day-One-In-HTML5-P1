@@ -1,67 +1,68 @@
 <!DOCTYPE html>
 <html lang="en">
-<head>
-    <meta charset="UTF-8">
-    <meta name="viewport" content="width=device-width, initial-scale=1.0">
-    <title>HTML5: Learning Audio & Video - P1</title>
-    <link rel="stylesheet" href="audio-video-structure-css/av-structure.css">
+    <head>
+        <meta charset="UTF-8">
+        <meta name="viewport" content="width=device-width, initial-scale=1.0">
+        <title>HTML5: Learning Audio & Video - P1</title>
+        <link rel="stylesheet" href="audio-video-structure-css/av-structure.css">
 
         <!-- First thing to do is to link the CSS file to this HTML file using the <link> tag. The rel attribute specifies the relationship between the current document and the linked file, which is "stylesheet" in this case. The href attribute provides the path to the CSS file. Adding this line inside the <head> section ensures that the styles defined in the CSS file are applied to this HTML document. As in this case, the CSS file is linked correctly. -->
 
-</head>
+    </head>
 
 
-<body>
+    <body>
 
-    <header>
-        <nav class="nav-links">
-            <ul>
-                <li><a href="Home.html">Home</a></li>
-                <li><a href="AboutUs.html">About Us</a></li>
-                <li><a href="instructions.html">Instructions</a></li>
-                <li><a href="audio-video.html">Audio & Video</a></li>
-                <li><a href="flex.html">Flex</a></li>
-                <li><a href="table.html">Table</a></li>
-            </ul>
+        <header>
+            <nav class="nav-links">
+                <ul>
+                    <li><a href="Home.html">Home</a></li>
+                    <li><a href="AboutUs.html">About Us</a></li>
+                    <li><a href="instructions.html">Instructions</a></li>
+                    <li><a href="audio-video.html">Audio & Video</a></li>
+                    <li><a href="flex.html">Flex</a></li>
+                    <li><a href="form.html">Form</a></li>
+                    <li><a href="table.html">Table</a></li>
+                </ul>
 
-            <!-- Notice that the links are relative paths to other HTML files in the same directory and the nav tag has been given a class: class="nav-links" -->
-        </nav>
-
-
-    </header>
-
-    <main>
-
-        <h1>HTML5: Learning Audio & Video - P1</h1>
-
-        <h2>Startup Audio</h2>
-
-        <p>Play the audio file below by clicking the play button:</p>
-        <audio controls src="20260104-media/html5-p1-a1.mp3"></audio>
-
-        <!-- This is exactly how you embed audio in HTML5. <audio> tag lets you add the audio file and src="source link" adds the audio file. But to really show the audio file on the page and make it playable, you need to add the controls attribute ahead of src tag as shown above. -->
-
-        <h2>Startup Video</h2>
-
-        <video width="640" height="360" controls>
-        <source controls src="20260104-media/html5-p1-v1.mp4" type="video/mp4">
-        Your browser does not support the video tag.
-        </video>
-
-        <!-- This is exactly how you embed video in HTML5. <video> tag lets you add the video file. Inside the <video> tag, you need to add the <source> tag which contains src="source link" and type="video file type" attributes. To really show the video file on the page and make it playable, you need to add the controls attribute inside the <video> tag as shown above. Only the additional width and height attributes are used to define the size of the video player. -->
-
-        <h2>Video from External Sources (Youtube)</h2>
-
-        <iframe width="560" height="315" src="https://www.youtube.com/embed/D119bFAXeIY?si=XDJOja-FNw3WgW0m" title="YouTube video player" frameborder="0" allow="accelerometer; autoplay; clipboard-write; encrypted-media; gyroscope; picture-in-picture; web-share" referrerpolicy="strict-origin-when-cross-origin" allowfullscreen></iframe>
-
-        <!-- This is how you embed a YouTube video in HTML5. The <iframe> tag is used to embed the video from an external source like YouTube. The src attribute contains the URL of the YouTube video, and the width and height attributes define the size of the embedded player. -->
-
-    </main>
+                <!-- Notice that the links are relative paths to other HTML files in the same directory and the nav tag has been given a class: class="nav-links" -->
+            </nav>
 
 
-    <footer>
-        <p id="footertxt">© 2024 Your Company Name. All rights reserved.</p>
-    </footer>
+        </header>
 
-</body>
+        <main>
+
+            <h1>HTML5: Learning Audio & Video - P1</h1>
+
+            <h2>Startup Audio</h2>
+
+            <p>Play the audio file below by clicking the play button:</p>
+            <audio controls src="20260104-media/html5-p1-a1.mp3"></audio>
+
+            <!-- This is exactly how you embed audio in HTML5. <audio> tag lets you add the audio file and src="source link" adds the audio file. But to really show the audio file on the page and make it playable, you need to add the controls attribute ahead of src tag as shown above. -->
+
+            <h2>Startup Video</h2>
+
+            <video width="640" height="360" controls>
+            <source controls src="20260104-media/html5-p1-v1.mp4" type="video/mp4">
+            Your browser does not support the video tag.
+            </video>
+
+            <!-- This is exactly how you embed video in HTML5. <video> tag lets you add the video file. Inside the <video> tag, you need to add the <source> tag which contains src="source link" and type="video file type" attributes. To really show the video file on the page and make it playable, you need to add the controls attribute inside the <video> tag as shown above. Only the additional width and height attributes are used to define the size of the video player. -->
+
+            <h2>Video from External Sources (Youtube)</h2>
+
+            <iframe width="560" height="315" src="https://www.youtube.com/embed/D119bFAXeIY?si=XDJOja-FNw3WgW0m" title="YouTube video player" frameborder="0" allow="accelerometer; autoplay; clipboard-write; encrypted-media; gyroscope; picture-in-picture; web-share" referrerpolicy="strict-origin-when-cross-origin" allowfullscreen></iframe>
+
+            <!-- This is how you embed a YouTube video in HTML5. The <iframe> tag is used to embed the video from an external source like YouTube. The src attribute contains the URL of the YouTube video, and the width and height attributes define the size of the embedded player. -->
+
+        </main>
+
+
+        <footer>
+            <p id="footertxt">© 2026 Khan Nuruzzaman. All rights reserved.</p>
+        </footer>
+
+    </body>
 </html>
