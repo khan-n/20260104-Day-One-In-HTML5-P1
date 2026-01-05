@@ -1,0 +1,122 @@
+<!DOCTYPE html>
+<html lang="en">
+    <head>
+        <meta charset="UTF-8">
+        <meta name="viewport" content="width=device-width, initial-scale=1.0">
+        <title>Table Creation</title>
+        <link rel="stylesheet" href="audio-video-structure-css/av-structure.css">
+
+        <!-- First thing to do is to link the CSS file to this HTML file using the <link> tag. The rel attribute specifies the relationship between the current document and the linked file, which is "stylesheet" in this case. The href attribute provides the path to the CSS file. Adding this line inside the <head> section ensures that the styles defined in the CSS file are applied to this HTML document. As in this case, the CSS file is linked correctly. -->
+
+        <style>
+            
+            table {
+                border-collapse: collapse;
+                width: 100%;
+            }
+            th, td {
+                border: 1px solid black;
+                padding: 8px;
+                text-align: center;
+            }
+        </style>
+    </head>
+
+    <body>
+            <nav class="nav-links">
+                <ul>
+                    <li><a href="Home.html">Home</a></li>
+                    <li><a href="AboutUs.html">About Us</a></li>
+                    <li><a href="instructions.html">Instructions</a></li>
+                    <li><a href="audio-video.html">Audio & Video</a></li>
+                    <li><a href="flex.html">Flex</a></li>
+                    <li><a href="table.html">Table</a></li>
+                </ul>
+
+                <!-- Notice that the links are relative paths to other HTML files in the same directory and the nav tag has been given a class: class="nav-links" -->
+            </nav>
+        
+        <section>
+            <h1>HTML5: Creating Tables - P1</h1>
+
+            <table border="2">
+                <caption>Daily Schedule</caption>
+                <thead>
+                    <tr>
+                        <th>Saturday</th>
+                        <th>Task</th>
+                        <th>Sunday</th>
+                        <th>Task</th>
+                        <th>Monday</th>
+                        <th>Task</th>
+                        <th>Wednesday</th>
+                        <th>Task</th>
+                        <th>Thursday</th>
+                        <th>Task</th>
+                        <th>Wednesday</th>
+                        <th>Task</th>
+                        <th>Friday</th>
+                        <th>Task</th>
+                    </tr>
+                    <!-- thead: Table Header; tr: Table Row; th: Table Header; Note that the QTY or Number of "th" elements determines the number of columns (header) in the table! -->
+                </thead>
+                
+                <tbody>
+                    <tr>
+                        <td>9:00 AM</td>
+                        <td>Mou Chamber </td>
+                        <td>9:00 AM, Row 3</td>
+                        <td>9:00 AM, Row 4</td>
+                        <td>9:00 AM, Row 5</td>
+                        <td>9:00 AM, Row 6</td>
+                        <td>9:00 AM, Row 7</td>
+                        <td>9:00 AM, Row 8</td>
+                        <td>9:00 AM, Row 9</td>
+                        <td>9:00 AM, Row 10</td>
+                        <td>9:00 AM, Row 11</td>
+                        <td>9:00 AM, Row 12</td>
+                        <td>9:00 AM, Row 13</td>
+                        <td>9:00 AM, Row 14</td>
+                    </tr>
+                    <!-- tbody: Table Body; tr: Table Row; td: Table Data; Note that the QTY or Number of "td" elements determines the number of columns (non-header) in the table! -->
+
+                    <tr>
+                        <td>10:00 AM</td>
+                        <td>Go to Godabag</td>
+                    </tr>
+                    <tr>
+                        <td>11:00 AM</td>
+                        <td>Go to sleep</td>
+                    </tr>
+                    <tr>
+                        <td>12:00 AM</td>
+                        <td>Sleeping.</td>
+                    </tr>
+                    <tr>
+                        <td>1:00 PM</td>
+                        <td>Sleeping..</td>
+                    </tr>
+                    <tr>
+                        <td>2:00 PM</td>
+                        <td>Wake up to pray</td>
+                    </tr>
+                    <tr>
+                        <td>3:00 PM</td>
+                        <td>Lunch</td>
+                    </tr>
+                    <tr>
+                        <td>4:00 PM</td>
+                        <td>Go to Monowara Hospital</td>
+                    </tr>
+                    <!-- Note that the number of tr elements in the tbody determines the number of rows in the table body! -->
+                </tbody>
+                <tfoot>
+                    <tr>
+                        <td colspan="14">Number of hours in total</td>
+                        <td>To be determined</td>
+                    </tr>
+                </tfoot>
+            </table>
+        </section>
+    </body>
+</html>

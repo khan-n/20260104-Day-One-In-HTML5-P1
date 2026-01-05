@@ -1,0 +1,28 @@
+nav li{
+    display: inline;
+    list-style: none;
+    margin-right: 50px;
+    
+}
+
+nav li a{
+    text-decoration: none;
+    color: black;
+
+}
+
+nav li:hover{
+    background-color: gray;
+}
+
+nav ul{
+    display: flex;
+    justify-content: flex-end;
+}
+
+#footertxt{
+    text-align: center;
+    padding: 20px;
+    background-color: #f1f1f1;
+    margin-top: 20px;
+}   

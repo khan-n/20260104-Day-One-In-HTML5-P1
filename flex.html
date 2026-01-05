@@ -1,0 +1,112 @@
+<!DOCTYPE html>
+<html lang="en">
+    <head>
+        <meta charset="UTF-8">
+        <meta name="viewport" content="width=device-width, initial-scale=1.0">
+        <title>What is flex in HTML!</title>
+
+        <style>
+            .container {
+                display: flex;
+                flex-wrap: wrap;
+                gap: 10px;
+                background-color: #f0f0f0;
+                padding: 10px;
+                height: auto;
+            }
+            .container div {
+                background-color: #4CAF50;
+                color: white;
+                padding: 20px;
+                font-size: 30px;
+                text-align: center;
+                flex: 1 1 100px; /* Grow, shrink, basis */ 
+            }
+            .box-container {
+                display: flex;
+                flex-direction: row;
+                flex-wrap: wrap;
+                gap: 10px;
+                margin-top: 20px;
+            }
+            .box {
+                width: 100px;
+                height: 100px;
+                border: 2px solid blue;
+                background-color: #2196F3;
+                color: white;
+                display: flex;
+                align-items: center;
+                justify-content: center;
+                margin: 5px;
+            }
+            .card-container {
+                display: flex;
+                flex-direction: row;
+                flex-wrap: wrap;
+                gap: 15px;
+                margin-top: 20px;
+            }
+            .card {
+                width: 200px;
+                height: 100px;
+                border: 2px solid #555;
+                padding: 15px;
+                background-color: #e0e0e0;
+                box-shadow: 2px 2px 5px rgba(0,0,0,0.3);
+                color: #000;
+                font-size: 2em;
+                align-items: center;
+                justify-content: center;
+                margin: 5px;
+            }
+        </style>
+        
+        <link rel="stylesheet" href="audio-video-structure-css/av-structure.css">
+        <!-- First thing to do is to link the CSS file to this HTML file using the <link> tag. The rel attribute specifies the relationship between the current document and the linked file, which is "stylesheet" in this case. The href attribute provides the path to the CSS file. Adding this line inside the <head> section ensures that the styles defined in the CSS file are applied to this HTML document. As in this case, the CSS file is linked correctly. -->
+    </head>
+
+
+    
+    <body>
+        <nav class="nav-links">
+            <ul>
+                <li><a href="Home.html">Home</a></li>
+                <li><a href="AboutUs.html">About Us</a></li>
+                <li><a href="instructions.html">Instructions</a></li>
+                <li><a href="audio-video.html">Audio & Video</a></li>
+                <li><a href="flex.html">Flex</a></li>
+                <li><a href="table.html">Table</a></li>
+            </ul>
+
+            <!-- Notice that the links are relative paths to other HTML files in the same directory and the nav tag has been given a class: class="nav-links" -->
+        </nav>
+
+        <div class="container">
+            <div>1</div>
+            <div>2</div>
+            <div>3</div>
+            <div>4</div>
+            <div>5</div>
+            <div>6</div>
+            <div>7</div>
+        </div>
+
+        <div class="box-container">
+            <!-- typing .box{$}*5 create copies according to the given number. in this case 5 !-->
+            <div class="box">Box 1</div>
+            <div class="box">Box 2</div>
+            <div class="box">Box 3</div>
+            <div class="box">Box 4</div>
+            <div class="box">Box 5</div>
+            <div class="box">Box 6</div>
+        </div>
+
+        <div class="card-container">
+            <div class="card">Card 1</div>
+            <div class="card">Card 2</div>
+            <div class="card">Card 3</div>
+        </div>
+    
+    </body>
+</html>
